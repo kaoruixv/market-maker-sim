@@ -1,6 +1,6 @@
 --- Realistic Statistical Risk Profile ---
-Mean PnL:           $255.07
-Standard Deviation: $41.08
-Variance:           $1687.69
-Min PnL:            $99.24
-Max PnL:            $387.39
+Mean PnL:           $255.29
+Standard Deviation: $42.02
+Variance:           $1765.54
+Min PnL:            $118.84
+Max PnL:            $399.87
